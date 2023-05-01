@@ -208,7 +208,7 @@ function( x )
 
 For more information on what types of things this applies to see section <a href="#solve-as-geo">Solve as geo</a>.
 
-# Creating a set.
+# Creating a set of data.
 
 There are four methods for loading data. For fractional base number conversion, the <a href="https://github.com/Recoskie/Fl64" target="_blank">FL64 library</a> needs to be loaded.
 
@@ -256,7 +256,9 @@ catch( e )
 }
 ```
 
-### When displaying a set of data, the array index and value is shown in any message output function.
+### Displaying a set.
+
+When displaying a set of data, the array index and value is shown in any message output function.
 
 ```javascript
 //Create a basic set.
@@ -276,7 +278,9 @@ X2 = 30
 ---------------------------------------------------------*/
 ```
 
-### Sets are the same as arrays.
+### Set array methods.
+
+Sets are the same as arrays in javascript.
 
 ```javascript
 //Create a basic set.
@@ -308,7 +312,7 @@ X2 = 32
 ---------------------------------------------------------*/
 ```
 
-### Sets also support Array methods: reverse(), splice(), shift(), unshift(), push(), pop().
+Sets also support Array methods: reverse(), splice(), shift(), unshift(), push(), pop().
 
 If FL64 is loaded, all float number binary operations and error correction and fraction conversion functions are then applied to the array. This allows Sets to use all FL64 operations.
 
