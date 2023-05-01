@@ -316,9 +316,9 @@ Sets also support Array methods: reverse(), splice(), shift(), unshift(), push()
 
 If FL64 is loaded, all float number binary operations and error correction and fraction conversion functions are then applied to the array. This allows Sets to use all FL64 operations.
 
-<a href="https://github.com/Recoskie/Fl64" target="_blank">FL64 library Main page and Reference.</a>
+<a href="https://github.com/Recoskie/Fl64/wiki/Reference" target="_blank">FL64 library Main page and Reference.</a>
 
-<a href="https://github.com/Recoskie/Fl64#vectorarray-based-operations" target="_blank">FL64 library Set/Array implementation.</a>
+<a href="https://github.com/Recoskie/Fl64/wiki/Reference#vectorarray-based-operations" target="_blank">FL64 library Set/Array implementation.</a>
 
 ```javascript
 //Create a basic set.
