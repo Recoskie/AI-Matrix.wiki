@@ -1,3 +1,5 @@
+# Basic examples
+
 This code generates random data using Math random. It uses a three-dimensional loop to add together a three-dimensional set.
 
 ```javascript
@@ -206,7 +208,7 @@ function( x )
 
 For more information on what types of things this applies to see section <a href="#solve-as-geo">Solve as geo</a>.
 
-# Basic library use and reference.
+# Basic functions and use.
 
 There are four methods for loading data. For fractional base number conversion, the <a href="https://github.com/Recoskie/Fl64" target="_blank">FL64 library</a> needs to be loaded.
 
